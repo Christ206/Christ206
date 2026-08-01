@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there 👋 
+I'm CHRIS a 200 level student in Anambra state 
+i have had passion for tech sice i was 14
+currently I'm working towards developing my skills to become a Data Scientist /Data Analyst and i would be docmenting some of my projects and codes here 
+thanks and wish me luck 🤞 
 
 <!--
 **Christ206/Christ206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
